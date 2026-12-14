@@ -40,13 +40,6 @@
 ## 🛠️ Tech Stack
 
 <div align="center">
-
-### Programming Languages
-
-<img src="ht## 🛠️ Tech Stack
-
-<div align="center">
-
 ### Programming Languages
 
 <img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts&theme=dark" alt="Programming Languages" />
