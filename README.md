@@ -43,22 +43,36 @@
 
 ### Programming Languages
 
+<img src="ht## 🛠️ Tech Stack
+
+<div align="center">
+
+### Programming Languages
+
 <img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts&theme=dark" alt="Programming Languages" />
 
-### Web Development
+### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="Web Development" />
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite,tailwind&theme=dark" alt="Frontend Development" />
 
-### Database
+### Backend Development
 
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi&theme=dark" alt="Backend Development" />
+
+### Database & ORM
+
+<img src="https://skillicons.dev/icons?i=mysql,prisma&theme=dark" alt="Database & ORM" />
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" />
 
 ### Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,mysql&theme=dark" alt="Development Tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development Tools" />
+
+### AI Coding Tools
+
+<img src="https://img.shields.io/badge/OpenAI%20Codex-181717?style=for-the-badge&logoColor=white" alt="OpenAI Codex" />
 
 </div>
-
 
 ---
 
