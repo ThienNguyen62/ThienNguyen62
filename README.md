@@ -36,10 +36,10 @@
 <br clear="right"/>
 
 ---
-
 ## 🛠️ Tech Stack
 
 <div align="center">
+
 ### Programming Languages
 
 <img src="https://skillicons.dev/icons?i=cpp,python,java,js,ts&theme=dark" alt="Programming Languages" />
@@ -66,6 +66,7 @@
 <img src="https://img.shields.io/badge/OpenAI%20Codex-181717?style=for-the-badge&logoColor=white" alt="OpenAI Codex" />
 
 </div>
+
 
 ---
 
